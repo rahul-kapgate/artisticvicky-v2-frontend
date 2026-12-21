@@ -19,6 +19,7 @@ import type {
 } from "@/types/studentArtwork";
 import { motion } from "framer-motion";
 import NotificationsSection from "@/components/NotificationsSection";
+import FeaturedProducts from "@/features/affiliate-products/components/FeaturedProducts";
 import Vicky from "/vicky.jpg";
 import FreeMockPopup from "@/components/FreeMockPopup";
 import ReviewsSection from "@/components/ReviewsSection";
@@ -1043,6 +1044,7 @@ function Home() {
       </section>
 
       <NotificationsSection />
+      <FeaturedProducts />
 
       {/* ══════════════ WHY SECTION ══════════════ */}
       <section className="py-12 px-6 bg-gradient-to-b from-white via-purple-50 to-white">

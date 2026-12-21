@@ -4,6 +4,7 @@ import ScrollToTop from "@/components/ScrollToTop";
 
 // 🏠 Main Pages
 import Home from "@/Pages/Home";
+import ArtSupplies from "@/Pages/ArtSupplies";
 import Contact from "@/components/Contact";
 import NotFound from "@/Pages/NotFound";
 
@@ -52,6 +53,7 @@ function App() {
           {/* 🏠 Public Pages */}
           <Route index element={<Home />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="art-supplies" element={<ArtSupplies />} />
 
           {/* ⚙️ Footer Links */}
           <Route path="privacy-policy" element={<PrivacyPolicy />} />

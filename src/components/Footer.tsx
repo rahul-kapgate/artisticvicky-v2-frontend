@@ -169,6 +169,18 @@ function Footer() {
               </button>
             </li>
 
+            <li>
+              <Link
+                to="/art-supplies"
+                className="text-[13px] text-slate-500 hover:text-cyan-300 transition-colors flex items-center gap-1 group"
+              >
+                <span className="opacity-0 group-hover:opacity-100 transition-opacity text-[10px]">
+                  →
+                </span>
+                Art Supplies
+              </Link>
+            </li>
+
             {/* About */}
             <li>
               <button
