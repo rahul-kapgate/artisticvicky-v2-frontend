@@ -139,13 +139,19 @@ function Header() {
             </div>
           </Link>
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center space-x-8 font-medium">
+          <nav className="hidden lg:flex items-center gap-5 xl:gap-8 font-medium">
             <button
               onClick={() => handleNavClick("courses")}
               className="text-gray-200 hover:text-cyan-300 transition-colors duration-200"
             >
               Courses
             </button>
+            <Link
+              to="/art-supplies"
+              className="text-gray-200 hover:text-cyan-300 transition-colors duration-200"
+            >
+              Art Supplies
+            </Link>
             <button
               onClick={() => handleNavClick("about")}
               className="text-gray-200 hover:text-cyan-300 transition-colors duration-200"
@@ -165,7 +171,7 @@ function Header() {
             {user ? (
               <>
                 {/* Desktop */}
-                <div className="hidden sm:flex items-center gap-3">
+                <div className="hidden lg:flex items-center gap-3">
                   {/* Art Avatar → navigate to profile */}
                   <button
                     onClick={() => navigate("/profile")}
@@ -191,7 +197,7 @@ function Header() {
                 </div>
 
                 {/* Mobile */}
-                <div className="relative sm:hidden profile-menu">
+                <div className="relative lg:hidden profile-menu">
                   <button
                     onClick={() => navigate("/profile")}
                     className="rounded-xl overflow-hidden hover:ring-2 hover:ring-cyan-400 transition-all"
@@ -242,7 +248,7 @@ function Header() {
 
             {/* Hamburger */}
             <button
-              className="md:hidden text-cyan-300 focus:outline-none"
+              className="lg:hidden text-cyan-300 focus:outline-none"
               onClick={() => setIsOpen(!isOpen)}
             >
               {isOpen ? <X size={26} /> : <Menu size={26} />}
@@ -253,7 +259,7 @@ function Header() {
 
       {/* Mobile Nav */}
       {isOpen && (
-        <div className="md:hidden bg-[#0a0f2c]/95 backdrop-blur-lg border-t border-blue-900/40 shadow-inner animate-fadeIn">
+        <div className="lg:hidden bg-[#0a0f2c]/95 backdrop-blur-lg border-t border-blue-900/40 shadow-inner animate-fadeIn">
           <nav className="flex flex-col items-center space-y-4 py-4 text-gray-200 font-medium">
             {user && (
               <button
@@ -272,6 +278,13 @@ function Header() {
             >
               Courses
             </button>
+            <Link
+              to="/art-supplies"
+              onClick={() => setIsOpen(false)}
+              className="hover:text-cyan-300 transition-colors duration-200"
+            >
+              Art Supplies
+            </Link>
             <button
               onClick={() => handleNavClick("about")}
               className="hover:text-cyan-300 transition-colors duration-200"
